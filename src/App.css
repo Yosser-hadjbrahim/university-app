@@ -1,0 +1,87 @@
+
+.app {
+    width: 100%;
+    min-height: 100vh;
+    text-align: center;
+    background-color: #f4f6fb;
+}
+
+.students-list {
+    width: 95%;
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.students-list h2 {
+    color: #253A70;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Bouton Ajouter */
+.students-list > button {
+    background-color: #253A70;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.students-list > button:hover {
+    background-color: #405b9c;
+    transform: translateY(-2px);
+}
+
+/* Zone de recherche */
+.recherche {
+    margin: 25px auto;
+}
+
+.recherche input {
+    width: 90%;
+    max-width: 350px;
+    padding: 12px 15px;
+    border: 1px solid #cbd2e1;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.recherche input:focus {
+    border-color: #253A70;
+    box-shadow: 0 0 5px rgba(37, 58, 112, 0.2);
+}
+
+/* Message aucun résultat */
+.students-list > p {
+    color: #777;
+    margin: 25px;
+}
+
+/* Compteur */
+.counter {
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.counter h2 {
+    color: #253A70;
+}
+
+.counter button {
+    background-color: #253A70;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    margin-top: 10px;
+}
+
+.counter button:hover {
+    background-color: #405b9c;
+}
